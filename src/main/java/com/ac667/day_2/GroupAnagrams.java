@@ -15,8 +15,6 @@ public class GroupAnagrams {
             groups.computeIfAbsent(sortedStr, k -> new ArrayList<>()).add(i);
         }
 
-        List<List<String>> result = new ArrayList<>(groups.values());
-
-        return result;
+        return new ArrayList<>(groups.values());
     }
 }
